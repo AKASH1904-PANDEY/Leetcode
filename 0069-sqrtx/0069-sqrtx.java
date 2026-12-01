@@ -1,15 +1,17 @@
 class Solution {
     public int mySqrt(int x) {
-       int l = 0, h = 100000,ans = 0;
-        while(l <= h) {
-            int m = (l + h)/2;
-            if((long)m*m <= x){
-                ans = m;
-                l = m + 1;
-            }
-            else
-                h = m - 1;
+       int low =0;
+       int high =x;
+       int ans =0;
+       while(low<=high){
+        int mid = low + (high-low)/2;
+        if((long)mid*mid<=x){
+            ans = mid;
+            low =mid+1;
+        }else {
+           high = mid-1; 
         }
-        return ans; 
+       }
+       return ans;
     }
 }
