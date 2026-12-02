@@ -1,30 +1,27 @@
 class Solution {
     public int search(int[] nums, int target) {
-       int n = nums.length;
-       int low =0;
-       int high =n-1;
-       while(low<=high){
-        int mid = low+(high-low)/2;
+      int left =0;
+      int n = nums.length;
+      int right = n-1;
+      while(left<=right){
+        int mid = left+(right-left)/2;
         if(nums[mid]==target){
             return mid;
         }
-        //we will go to check that  the the left half is sorted or not 
-        if(nums[low]<=nums[mid]){
-            if(nums[low]<=target && nums[mid]>target){
-                high = mid-1;
+        if(nums[left]<=nums[mid]){
+        if(nums[left]<=target && target<nums[mid]){
+           right= mid-1;
+        }else{
+          left = mid+1;
+        }
+        }else{
+            if(nums[mid]<target && target<=nums[right]){
+                left = mid+1;
             }else{
-                low = mid+1;
+                right = mid-1;
             }
         }
-        // we will check the right half in this 
-        else{
-            if(nums[high]>=target && nums[mid]<target){
-                low = mid+1;
-            }else{
-                high = mid-1;
-            }
-        }
-       }
-        return -1;
+      } 
+      return -1;
     } 
 }
