@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -482,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/AKASH1904-PANDEY/Leetcode/tree/master/0389-find-the-difference) |
